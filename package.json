@@ -1,0 +1,27 @@
+{
+  "name": "visual-testing-framework",
+  "version": "1.0.0",
+  "description": "A configurable visual testing framework using BrowserStack and Percy.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/tests/visualTest.js"
+  },
+  "dependencies": {
+    "@percy/script": "^1.1.0",
+    "@percy/webdriverio": "^3.3.1",
+    "browserstack-local": "^1.4.5",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "webdriverio": "^9.18.4"
+  },
+  "devDependencies": {
+    "@percy/cli": "^1.31.1",
+    "@percy/puppeteer": "^1.1.0",
+    "eslint": "^9.32.0",
+    "jest": "^27.0.6",
+    "prettier": "^3.6.2",
+    "puppeteer": "^24.15.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

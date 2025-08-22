@@ -1,0 +1,28 @@
+module.exports = {
+  projectName: "Visual Testing Framework",
+  version: 2,
+  snapshot: {
+    widths: [375, 768, 1920],
+    minHeight: 1024,
+    enableJavaScript: true,
+    percyCss: ".percy-hide { display: none; }",
+    ignoreRegions: [
+      { selector: '.ad-banner' }
+    ]
+  },
+  ignore: ["**/node_modules/**", "**/dist/**"]
+};
+
+async function captureSnapshot(page, snapshotName) {
+  await percySnapshot(page, snapshotName, {
+    minHeight: 1200,
+    enableJavaScript: true,
+    // ...other options...
+  });
+}
+
+// imageUtils.test.js
+const { compareImages } = require('./imageUtils');
+test('compareImages returns 0 for identical images', () => {
+  // ...test code...
+});
